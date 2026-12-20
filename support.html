@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InvoiceKit · Support</title>
+<style>
+  :root { --brand:#4338ca; --bg:#fff; --fg:#1f1f1f; --muted:#5f6368; --line:#e3e6ea; --surface:#f8f9fa; }
+  @media (prefers-color-scheme: dark) { :root { --brand:#a5b4fc; --bg:#171717; --fg:#e8eaed; --muted:#9aa0a6; --line:#3c4043; --surface:#202124; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+  main { max-width:780px; margin:0 auto; padding:56px 24px 96px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:24px; margin-bottom:36px; }
+  h1 { font-size:28px; line-height:1.3; margin:0 0 12px; }
+  h2 { font-size:20px; margin:44px 0 12px; }
+  p,li { margin:10px 0; }
+  ul { padding-left:22px; }
+  .meta { color:var(--muted); font-size:14px; }
+  .lede { background:var(--surface); border-left:3px solid var(--brand); padding:16px 20px; margin:24px 0; border-radius:0 8px 8px 0; }
+  a { color:var(--brand); }
+  footer { border-top:1px solid var(--line); margin-top:56px; padding-top:20px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>InvoiceKit · Support</h1>
+  <p class="meta">InvoiceKit for iOS · com.dreamofxm.invoicekit</p>
+</header>
+
+<div class="lede">
+  <strong>InvoiceKit runs entirely on your iPhone.</strong> Nothing is uploaded, so most questions are answered here without needing a reply from us. If something still looks wrong, tell us and we will fix it.
+</div>
+
+<h2>1. Before you write in</h2>
+<ul>
+  <li><strong>Smart Fill found no amounts.</strong> Put one number per line item, for example <em>Frontend 24 hrs at 85, Design 1500, 8 percent tax, Net 14</em>. The parser reads amounts and the tax rate; it does not read dates of service.</li>
+  <li><strong>Receipt Scan returns nothing.</strong> It uses Apple's on-device text recognition, so the photo needs to be in focus and the text roughly upright. It works offline and never sends the image anywhere.</li>
+  <li><strong>The exported PDF has a footer.</strong> The free plan exports one invoice carrying a small "Made with InvoiceKit" line. Unlocking removes it and makes exports unlimited.</li>
+  <li><strong>An invoice seems missing.</strong> Drafts are saved on this device only. Restoring a device backup brings them back; deleting the app without a backup deletes them.</li>
+</ul>
+
+<h2>2. Purchases and refunds</h2>
+<p>Subscriptions and the one-time unlock are sold by the Apple App Store. Manage, cancel, or request a refund at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>. Apple handles the payment, and we cannot see or change your billing.</p>
+<p>If you paid for the unlock but the app still shows the free plan, open the unlock screen once and tap <em>Restore Purchases</em>. If that fails, send us the receipt and we will look into it.</p>
+
+<h2>3. Reach us</h2>
+<ul>
+  <li>Email: <a href="mailto:hangzhou.gxm@gmail.com" target="_blank" rel="noopener">hangzhou.gxm@gmail.com</a> — replies usually within two business days.</li>
+  <li>Public issues: <a href="https://github.com/hnyxgxm/invoicekit-privacy/issues" target="_blank" rel="noopener">github.com/hnyxgxm/invoicekit-privacy/issues</a></li>
+  <li>Developer: Xiaoming Guo</li>
+</ul>
+
+<h2>4. Related pages</h2>
+<ul>
+  <li><a href="./">Privacy Policy</a></li>
+  <li><a href="./terms.html">Terms of Use</a></li>
+</ul>
+</main>
+<footer>InvoiceKit · This page is the support URL listed in the App Store and linked from the in-app paywall.</footer>
+</body>
+</html>
